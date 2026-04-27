@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "981897568645",
+    "project_id": "lab4-nurshahidatul",
+    "storage_bucket": "lab4-nurshahidatul.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981897568645:android:aba97552861a6b21c1e4ec",
+        "android_client_info": {
+          "package_name": "com.example.lab4_nurshahidatul"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvJzL88mVLy_DgC9YsOBhmB7DtYKrj-EM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
